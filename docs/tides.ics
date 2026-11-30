@@ -8,95 +8,23 @@ X-WR-TIMEZONE:Europe/Jersey
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:tideline-sthelier-20261129T035700Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261129T035722Z
-DTEND:20261129T042722Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▼ Low tide 03:57 (2.4 m)
-DESCRIPTION:LOW TIDE 03:57\, 2.4 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
-END:VEVENT
-BEGIN:VEVENT
-UID:tideline-sthelier-20261129T092900Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261129T092902Z
-DTEND:20261129T095902Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 09:29 (10.3 m) · surf 06:29
-DESCRIPTION:HIGH TIDE 09:29\, 10.3 m above chart datum (St Helier)\n\nSUR
- F: 06:29–09:29 on the flooding tide\nSurf forecast not available yet fo
- r this date. It will appear here once it's within range.\n\nSAIL: 06:29
- –09:29 on the flood or 09:29–12:29 on the ebb\n\nLIGHT: daylight (sun
- rise 07:40\, sunset 16:16)\nTIDES: Mid-cycle between springs and neaps.\n
- \nUpdated 29 Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4).
-  Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Surf window opens now. High tide 09:29 (10.3 m) · surf 06:29
-TRIGGER:-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tideline-sthelier-20261129T162500Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261129T162450Z
-DTEND:20261129T165450Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▼ Low tide 16:24 (2.2 m)
-DESCRIPTION:LOW TIDE 16:24\, 2.2 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
-END:VEVENT
-BEGIN:VEVENT
-UID:tideline-sthelier-20261129T215700Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261129T215720Z
-DTEND:20261129T222720Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 21:57 (9.7 m) · surf 18:57
-DESCRIPTION:HIGH TIDE 21:57\, 9.7 m above chart datum (St Helier)\n\nSURF
- : 18:57–21:57 on the flooding tide\nSurf forecast not available yet for
-  this date. It will appear here once it's within range.\n\nSAIL: 18:57–
- 21:57 on the flood or 21:57–00:57 on the ebb\n\nLIGHT: after dark (sunr
- ise 07:40\, sunset 16:16)\nTIDES: Mid-cycle between springs and neaps.\n\
- nUpdated 29 Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). 
- Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Surf window opens now. High tide 21:57 (9.7 m) · surf 18:57
-TRIGGER:-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tideline-sthelier-20261130T044600Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261130T044620Z
-DTEND:20261130T051620Z
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261130T044621Z
+DTEND:20261130T051621Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 04:46 (2.9 m)
 DESCRIPTION:LOW TIDE 04:46\, 2.9 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261130T102200Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261130T102158Z
 DTEND:20261130T105158Z
 LOCATION:St Helier\, Jersey
@@ -107,7 +35,7 @@ DESCRIPTION:HIGH TIDE 10:21\, 9.7 m above chart datum (St Helier)\n\nSURF
   this date. It will appear here once it's within range.\n\nSAIL: 07:21–
  10:21 on the flood or 10:21–13:21 on the ebb\n\nLIGHT: daylight (sunris
  e 07:42\, sunset 16:15)\nTIDES: Mid-cycle between springs and neaps.\n\nU
- pdated 29 Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). We
+ pdated 30 Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). We
  ather\, swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -117,22 +45,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261130T171600Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261130T171610Z
 DTEND:20261130T174610Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 17:16 (2.7 m)
 DESCRIPTION:LOW TIDE 17:16\, 2.7 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261130T225500Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261130T225512Z
 DTEND:20261130T232512Z
 LOCATION:St Helier\, Jersey
@@ -143,7 +71,7 @@ DESCRIPTION:HIGH TIDE 22:55\, 9.1 m above chart datum (St Helier)\n\nSURF
   this date. It will appear here once it's within range.\n\nSAIL: 19:55–
  22:55 on the flood or 22:55–01:55 on the ebb\n\nLIGHT: after dark (sunr
  ise 07:42\, sunset 16:15)\nTIDES: Mid-cycle between springs and neaps.\n\
- nUpdated 29 Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). 
+ nUpdated 30 Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). 
  Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -153,24 +81,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261201T054000Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261201T054002Z
 DTEND:20261201T061002Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 05:40 (3.4 m)
 DESCRIPTION:LOW TIDE 05:40\, 3.4 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261201T112500Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261201T112449Z
-DTEND:20261201T115449Z
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261201T112448Z
+DTEND:20261201T115448Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▲ High tide 11:24 (9.2 m) · surf 08:24
@@ -179,7 +107,7 @@ DESCRIPTION:HIGH TIDE 11:24\, 9.2 m above chart datum (St Helier)\n\nSURF
   this date. It will appear here once it's within range.\n\nSAIL: 08:24–
  11:24 on the flood or 11:24–14:24 on the ebb\n\nLIGHT: daylight (sunris
  e 07:43\, sunset 16:15)\nTIDES: Mid-cycle between springs and neaps.\n\nU
- pdated 29 Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). We
+ pdated 30 Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). We
  ather\, swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -189,22 +117,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261201T181400Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261201T181339Z
 DTEND:20261201T184339Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 18:13 (3.2 m)
 DESCRIPTION:LOW TIDE 18:13\, 3.2 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261202T000500Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261202T000450Z
 DTEND:20261202T003450Z
 LOCATION:St Helier\, Jersey
@@ -214,8 +142,8 @@ DESCRIPTION:HIGH TIDE 00:04\, 8.7 m above chart datum (St Helier)\n\nSURF
  : 21:04–00:04 on the flooding tide\nSurf forecast not available yet for
   this date. It will appear here once it's within range.\n\nSAIL: 21:04–
  00:04 on the flood or 00:04–03:04 on the ebb\n\nLIGHT: after dark (sunr
- ise 07:43\, sunset 16:15)\nTIDES: Neap tides\, small range.\n\nUpdated 29
-  Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). Weather\, s
+ ise 07:43\, sunset 16:15)\nTIDES: Neap tides\, small range.\n\nUpdated 30
+  Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). Weather\, s
  well and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -226,22 +154,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261202T064200Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261202T064201Z
-DTEND:20261202T071201Z
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261202T064200Z
+DTEND:20261202T071200Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 06:42 (3.7 m)
 DESCRIPTION:LOW TIDE 06:42\, 3.7 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261202T123900Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261202T123834Z
 DTEND:20261202T130834Z
 LOCATION:St Helier\, Jersey
@@ -251,8 +179,8 @@ DESCRIPTION:HIGH TIDE 12:38\, 8.9 m above chart datum (St Helier)\n\nSURF
  : 09:38–12:38 on the flooding tide\nSurf forecast not available yet for
   this date. It will appear here once it's within range.\n\nSAIL: 09:38–
  12:38 on the flood or 12:38–15:38 on the ebb\n\nLIGHT: daylight (sunris
- e 07:44\, sunset 16:14)\nTIDES: Neap tides\, small range.\n\nUpdated 29 N
- ov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). Weather\, swe
+ e 07:44\, sunset 16:14)\nTIDES: Neap tides\, small range.\n\nUpdated 30 N
+ ov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). Weather\, swe
  ll and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -262,22 +190,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261202T191900Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261202T191853Z
 DTEND:20261202T194853Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 19:18 (3.4 m)
 DESCRIPTION:LOW TIDE 19:18\, 3.4 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261203T012000Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261203T012029Z
 DTEND:20261203T015029Z
 LOCATION:St Helier\, Jersey
@@ -287,8 +215,8 @@ DESCRIPTION:HIGH TIDE 01:20\, 8.6 m above chart datum (St Helier)\n\nSURF
  : 22:20–01:20 on the flooding tide\nSurf forecast not available yet for
   this date. It will appear here once it's within range.\n\nSAIL: 22:20–
  01:20 on the flood or 01:20–04:20 on the ebb\n\nLIGHT: after dark (sunr
- ise 07:45\, sunset 16:14)\nTIDES: Neap tides\, small range.\n\nUpdated 29
-  Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). Weather\, s
+ ise 07:45\, sunset 16:14)\nTIDES: Neap tides\, small range.\n\nUpdated 30
+  Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). Weather\, s
  well and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -299,24 +227,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261203T075100Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261203T075108Z
 DTEND:20261203T082108Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 07:51 (3.8 m)
 DESCRIPTION:LOW TIDE 07:51\, 3.8 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261203T135200Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261203T135215Z
-DTEND:20261203T142215Z
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261203T135216Z
+DTEND:20261203T142216Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▲ High tide 13:52 (8.9 m) · surf 10:52
@@ -324,8 +252,8 @@ DESCRIPTION:HIGH TIDE 13:52\, 8.9 m above chart datum (St Helier)\n\nSURF
  : 10:52–13:52 on the flooding tide\nSurf forecast not available yet for
   this date. It will appear here once it's within range.\n\nSAIL: 10:52–
  13:52 on the flood or 13:52–16:52 on the ebb\n\nLIGHT: daylight (sunris
- e 07:45\, sunset 16:14)\nTIDES: Neap tides\, small range.\n\nUpdated 29 N
- ov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). Weather\, swe
+ e 07:45\, sunset 16:14)\nTIDES: Neap tides\, small range.\n\nUpdated 30 N
+ ov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). Weather\, swe
  ll and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -335,22 +263,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261203T202700Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261203T202633Z
 DTEND:20261203T205633Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 20:26 (3.4 m)
 DESCRIPTION:LOW TIDE 20:26\, 3.4 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261204T022800Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261204T022821Z
 DTEND:20261204T025821Z
 LOCATION:St Helier\, Jersey
@@ -360,8 +288,8 @@ DESCRIPTION:HIGH TIDE 02:28\, 8.8 m above chart datum (St Helier)\n\nSURF
  : 23:28–02:28 on the flooding tide\nSurf forecast not available yet for
   this date. It will appear here once it's within range.\n\nSAIL: 23:28–
  02:28 on the flood or 02:28–05:28 on the ebb\n\nLIGHT: after dark (sunr
- ise 07:47\, sunset 16:13)\nTIDES: Neap tides\, small range.\n\nUpdated 29
-  Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). Weather\, s
+ ise 07:47\, sunset 16:13)\nTIDES: Neap tides\, small range.\n\nUpdated 30
+  Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). Weather\, s
  well and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -372,22 +300,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261204T085800Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261204T085814Z
 DTEND:20261204T092814Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 08:58 (3.5 m)
 DESCRIPTION:LOW TIDE 08:58\, 3.5 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261204T145600Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261204T145605Z
 DTEND:20261204T152605Z
 LOCATION:St Helier\, Jersey
@@ -398,7 +326,7 @@ DESCRIPTION:HIGH TIDE 14:56\, 9.1 m above chart datum (St Helier)\n\nSURF
   this date. It will appear here once it's within range.\n\nSAIL: 11:56–
  14:56 on the flood or 14:56–17:56 on the ebb\n\nLIGHT: daylight (sunris
  e 07:47\, sunset 16:13)\nTIDES: Mid-cycle between springs and neaps.\n\nU
- pdated 29 Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). We
+ pdated 30 Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). We
  ather\, swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -408,22 +336,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261204T212700Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
-DTSTART:20261204T212723Z
-DTEND:20261204T215723Z
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261204T212722Z
+DTEND:20261204T215722Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 21:27 (3.2 m)
 DESCRIPTION:LOW TIDE 21:27\, 3.2 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261205T032500Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261205T032500Z
 DTEND:20261205T035500Z
 LOCATION:St Helier\, Jersey
@@ -434,7 +362,7 @@ DESCRIPTION:HIGH TIDE 03:25\, 9.2 m above chart datum (St Helier)\n\nSURF
   this date. It will appear here once it's within range.\n\nSAIL: 00:25–
  03:25 on the flood or 03:25–06:25 on the ebb\n\nLIGHT: after dark (sunr
  ise 07:48\, sunset 16:13)\nTIDES: Mid-cycle between springs and neaps.\n\
- nUpdated 29 Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). 
+ nUpdated 30 Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). 
  Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -444,22 +372,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261205T095600Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261205T095614Z
 DTEND:20261205T102614Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 09:56 (3.2 m)
 DESCRIPTION:LOW TIDE 09:56\, 3.2 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261205T155000Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261205T155012Z
 DTEND:20261205T162012Z
 LOCATION:St Helier\, Jersey
@@ -470,7 +398,7 @@ DESCRIPTION:HIGH TIDE 15:50\, 9.4 m above chart datum (St Helier)\n\nSURF
   this date. It will appear here once it's within range.\n\nSAIL: 12:50–
  15:50 on the flood or 15:50–18:50 on the ebb\n\nLIGHT: daylight (sunris
  e 07:48\, sunset 16:13)\nTIDES: Mid-cycle between springs and neaps.\n\nU
- pdated 29 Nov\, 03:25. Tides: St Helier harmonic prediction (TICON-4). We
+ pdated 30 Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). We
  ather\, swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -480,15 +408,87 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261205T221900Z@tideline
-DTSTAMP:20261129T032510Z
-LAST-MODIFIED:20261129T032510Z
-SEQUENCE:498867
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
 DTSTART:20261205T221911Z
 DTEND:20261205T224911Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 22:19 (2.9 m)
 DESCRIPTION:LOW TIDE 22:19\, 2.9 m above chart datum (St Helier)\n\nUpdat
- ed 29 Nov\, 03:25.
+ ed 30 Nov\, 03:53.
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261206T041400Z@tideline
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261206T041338Z
+DTEND:20261206T044338Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▲ High tide 04:13 (9.6 m) · surf 01:13
+DESCRIPTION:HIGH TIDE 04:13\, 9.6 m above chart datum (St Helier)\n\nSURF
+ : 01:13–04:13 on the flooding tide\nSurf forecast not available yet for
+  this date. It will appear here once it's within range.\n\nSAIL: 01:13–
+ 04:13 on the flood or 04:13–07:13 on the ebb\n\nLIGHT: after dark (sunr
+ ise 07:49\, sunset 16:12)\nTIDES: Mid-cycle between springs and neaps.\n\
+ nUpdated 30 Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). 
+ Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Surf window opens now. High tide 04:13 (9.6 m) · surf 01:13
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261206T104600Z@tideline
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261206T104622Z
+DTEND:20261206T111622Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▼ Low tide 10:46 (2.9 m)
+DESCRIPTION:LOW TIDE 10:46\, 2.9 m above chart datum (St Helier)\n\nUpdat
+ ed 30 Nov\, 03:53.
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261206T163800Z@tideline
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261206T163737Z
+DTEND:20261206T170737Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▲ High tide 16:37 (9.7 m) · surf 13:37
+DESCRIPTION:HIGH TIDE 16:37\, 9.7 m above chart datum (St Helier)\n\nSURF
+ : 13:37–16:37 on the flooding tide\nSurf forecast not available yet for
+  this date. It will appear here once it's within range.\n\nSAIL: 13:37–
+ 16:37 on the flood or 16:37–19:37 on the ebb\n\nLIGHT: daylight (sunris
+ e 07:49\, sunset 16:12)\nTIDES: Mid-cycle between springs and neaps.\n\nU
+ pdated 30 Nov\, 03:53. Tides: St Helier harmonic prediction (TICON-4). We
+ ather\, swell and sea temperature: Open-Meteo. Not for navigation.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Surf window opens now. High tide 16:37 (9.7 m) · surf 13:37
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261206T230500Z@tideline
+DTSTAMP:20261130T035302Z
+LAST-MODIFIED:20261130T035302Z
+SEQUENCE:498891
+DTSTART:20261206T230504Z
+DTEND:20261206T233504Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▼ Low tide 23:05 (2.8 m)
+DESCRIPTION:LOW TIDE 23:05\, 2.8 m above chart datum (St Helier)\n\nUpdat
+ ed 30 Nov\, 03:53.
 END:VEVENT
 END:VCALENDAR
