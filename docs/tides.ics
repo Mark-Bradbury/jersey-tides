@@ -8,198 +8,83 @@ X-WR-TIMEZONE:Europe/Jersey
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:tideline-sthelier-20261201T112500Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261201T112448Z
-DTEND:20261201T115448Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 11:24 (9.2 m) · surf 08:24 · 1.6 m bumpy · Petit
-  Port
-DESCRIPTION:HIGH TIDE 11:24\, 9.2 m above chart datum (St Helier)\n\nSURF
- : 08:24–11:24 on the flooding tide\nSwell: 1.9 m at 9 s from the W\nSur
- f height (estimate): chest to head high\nWind: 19 mph from the S\, gustin
- g 36 mph (cross-offshore at the pick)\nConditions: Strong offshore: clean
-  faces but hard to paddle into\nBest spot in Jersey: Petit Port (reef by 
- Corbière\, experienced only)\nAlso considered: Watersplash (cross-shore)
- \; Les Brayes (cross-shore)\nSea temperature: 13.2°C\n\nSAIL: 08:24–11
- :24 on the flood or 11:24–14:24 on the ebb\n\nWEATHER at 08:24: drizzle
- \, 11°C\, 95% chance of rain\nLIGHT: daylight (sunrise 07:43\, sunset 16
- :15)\nTIDES: Mid-cycle between springs and neaps.\n\nUpdated 1 Dec\, 11:2
- 4. Tides: St Helier harmonic prediction (TICON-4). Weather\, swell and se
- a temperature: Open-Meteo. Not for navigation.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Surf window opens now. High tide 11:24 (9.2 m) · surf 08:24 
- · 1.6 m bumpy · Petit Port
-TRIGGER:-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tideline-sthelier-20261201T181400Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261201T181339Z
-DTEND:20261201T184339Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▼ Low tide 18:13 (3.2 m)
-DESCRIPTION:LOW TIDE 18:13\, 3.2 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
-END:VEVENT
-BEGIN:VEVENT
-UID:tideline-sthelier-20261202T000500Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261202T000449Z
-DTEND:20261202T003449Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 00:04 (8.7 m) · surf 21:04 Tue · 1.4 m bumpy · P
- etit Port
-DESCRIPTION:HIGH TIDE 00:04\, 8.7 m above chart datum (St Helier)\n\nSURF
- : 21:04–00:04 on the flooding tide\nSwell: 1.7 m at 9 s from the W\nSur
- f height (estimate): chest to head high\nWind: 18 mph from the SSW\, gust
- ing 28 mph (cross-shore at the pick)\nConditions: Bumpy and a little text
- ured\nBest spot in Jersey: Petit Port (reef by Corbière\, experienced on
- ly)\nAlso considered: Watersplash (cross-shore)\; Les Brayes (cross-shore
- )\nSea temperature: 13.2°C\n\nSAIL: 21:04–00:04 on the flood or 00:04
- –03:04 on the ebb\n\nWEATHER at 21:04: overcast\, 13°C\, 20% chance of
-  rain\nLIGHT: after dark (sunrise 07:43\, sunset 16:15)\nTIDES: Neap tide
- s\, small range.\n\nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic pred
- iction (TICON-4). Weather\, swell and sea temperature: Open-Meteo. Not fo
- r navigation.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Surf window opens now. High tide 00:04 (8.7 m) · surf 21:04 
- Tue · 1.4 m bumpy · Petit Port
-TRIGGER:-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tideline-sthelier-20261202T064200Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261202T064201Z
-DTEND:20261202T071201Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▼ Low tide 06:42 (3.7 m)
-DESCRIPTION:LOW TIDE 06:42\, 3.7 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
-END:VEVENT
-BEGIN:VEVENT
-UID:tideline-sthelier-20261202T123900Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261202T123834Z
-DTEND:20261202T130834Z
-LOCATION:St Helier\, Jersey
-TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 12:38 (8.9 m) · surf 09:38 · 1.6 m bumpy · Water
- splash
-DESCRIPTION:HIGH TIDE 12:38\, 8.9 m above chart datum (St Helier)\n\nSURF
- : 09:38–12:38 on the flooding tide\nSwell: 1.6 m at 9 s from the W\nSur
- f height (estimate): chest to head high\nWind: 14 mph from the SSW\, gust
- ing 22 mph (cross-shore at the pick)\nConditions: Bumpy and a little text
- ured\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso considered: 
- Les Brayes (cross-shore)\; Petit Port (cross-shore)\nSea temperature: 13.
- 2°C\n\nSAIL: 09:38–12:38 on the flood or 12:38–15:38 on the ebb\n\nW
- EATHER at 09:38: overcast\, 13°C\, 5% chance of rain\nLIGHT: daylight (s
- unrise 07:44\, sunset 16:14)\nTIDES: Neap tides\, small range.\n\nUpdated
-  1 Dec\, 11:24. Tides: St Helier harmonic prediction (TICON-4). Weather\,
-  swell and sea temperature: Open-Meteo. Not for navigation.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Surf window opens now. High tide 12:38 (8.9 m) · surf 09:38 
- · 1.6 m bumpy · Watersplash
-TRIGGER:-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tideline-sthelier-20261202T191900Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261202T191853Z
 DTEND:20261202T194853Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 19:18 (3.4 m)
 DESCRIPTION:LOW TIDE 19:18\, 3.4 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261203T012000Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261203T012029Z
-DTEND:20261203T015029Z
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261203T012028Z
+DTEND:20261203T015028Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 01:20 (8.6 m) · surf 22:20 Wed · 1.1 m clean · W
+SUMMARY:▲ High tide 01:20 (8.6 m) · surf 22:20 Wed · 1.2 m bumpy · W
  atersplash
 DESCRIPTION:HIGH TIDE 01:20\, 8.6 m above chart datum (St Helier)\n\nSURF
- : 22:20–01:20 on the flooding tide\nSwell: 1.1 m at 8 s from the W\nSur
- f height (estimate): waist to chest high\nWind: 15 mph from the SSE\, gus
- ting 23 mph (cross-offshore at the pick)\nConditions: Clean but short-per
- iod\, so a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAl
- so considered: Les Brayes (cross-offshore)\; Petit Port (cross-offshore)\
- nSea temperature: 13.2°C\n\nSAIL: 22:20–01:20 on the flood or 01:20–
- 04:20 on the ebb\n\nWEATHER at 22:20: overcast\, 11°C\, 33% chance of ra
- in\nLIGHT: after dark (sunrise 07:45\, sunset 16:14)\nTIDES: Neap tides\,
-  small range.\n\nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic predict
- ion (TICON-4). Weather\, swell and sea temperature: Open-Meteo. Not for n
- avigation.
+ : 22:20–01:20 on the flooding tide\nSwell: 1.2 m at 7 s from the W\nSur
+ f height (estimate): about chest high\nWind: 15 mph from the SW\, gusting
+  25 mph (cross-shore at the pick)\nConditions: Bumpy and a little texture
+ d\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso considered: Pet
+ it Port (cross-shore)\; Les Brayes (cross-onshore)\nSea temperature: 13.2
+ °C\n\nSAIL: 22:20–01:20 on the flood or 01:20–04:20 on the ebb\n\nWE
+ ATHER at 22:20: drizzle\, 13°C\, 63% chance of rain\nLIGHT: after dark (
+ sunrise 07:45\, sunset 16:14)\nTIDES: Neap tides\, small range.\n\nUpdate
+ d 2 Dec\, 17:57. Tides: St Helier harmonic prediction (TICON-4). Weather\
+ , swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 01:20 (8.6 m) · surf 22:20 
- Wed · 1.1 m clean · Watersplash
+ Wed · 1.2 m bumpy · Watersplash
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261203T075100Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261203T075109Z
 DTEND:20261203T082109Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 07:51 (3.8 m)
 DESCRIPTION:LOW TIDE 07:51\, 3.8 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261203T135200Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261203T135215Z
-DTEND:20261203T142215Z
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261203T135216Z
+DTEND:20261203T142216Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▲ High tide 13:52 (8.9 m) · surf 10:52 · 0.8 m clean · Water
  splash
 DESCRIPTION:HIGH TIDE 13:52\, 8.9 m above chart datum (St Helier)\n\nSURF
  : 10:52–13:52 on the flooding tide\nSwell: 0.8 m at 9 s from the W\nSur
- f height (estimate): about waist high\nWind: 15 mph from the SE\, gusting
-  21 mph (offshore at the pick)\nConditions: Clean but short-period\, so a
-  bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso conside
- red: Les Brayes (cross-offshore)\; Petit Port (offshore)\nSea temperature
- : 13.1°C\n\nSAIL: 10:52–13:52 on the flood or 13:52–16:52 on the ebb
- \n\nWEATHER at 10:52: partly cloudy\, 11°C\, 1% chance of rain\nLIGHT: d
- aylight (sunrise 07:45\, sunset 16:14)\nTIDES: Neap tides\, small range.\
- n\nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic prediction (TICON-4).
-  Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
+ f height (estimate): about waist high\nWind: 6 mph from the S\, gusting 1
+ 0 mph (cross-offshore at the pick)\nConditions: Clean but short-period\, 
+ so a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso con
+ sidered: Les Brayes (cross-offshore)\; Petit Port (cross-offshore)\nSea t
+ emperature: 13.3°C\n\nSAIL: 10:52–13:52 on the flood or 13:52–16:52 
+ on the ebb\n\nWEATHER at 10:52: overcast\, 13°C\, 13% chance of rain\nLI
+ GHT: daylight (sunrise 07:45\, sunset 16:14)\nTIDES: Neap tides\, small r
+ ange.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic prediction (TIC
+ ON-4). Weather\, swell and sea temperature: Open-Meteo. Not for navigatio
+ n.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 13:52 (8.9 m) · surf 10:52 
@@ -209,22 +94,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261203T202700Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261203T202632Z
 DTEND:20261203T205632Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 20:26 (3.4 m)
 DESCRIPTION:LOW TIDE 20:26\, 3.4 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261204T022800Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261204T022820Z
 DTEND:20261204T025820Z
 LOCATION:St Helier\, Jersey
@@ -233,15 +118,16 @@ SUMMARY:▲ High tide 02:28 (8.8 m) · surf 23:28 Thu · 0.6 m clean · W
  atersplash
 DESCRIPTION:HIGH TIDE 02:28\, 8.8 m above chart datum (St Helier)\n\nSURF
  : 23:28–02:28 on the flooding tide\nSwell: 0.6 m at 9 s from the W\nSur
- f height (estimate): knee to waist high\nWind: 12 mph from the SE\, gusti
- ng 16 mph (offshore at the pick)\nConditions: Clean but short-period\, so
-  a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso consi
- dered: Les Brayes (cross-offshore)\; Petit Port (offshore)\nSea temperatu
- re: 13.1°C\n\nSAIL: 23:28–02:28 on the flood or 02:28–05:28 on the e
- bb\n\nWEATHER at 23:28: partly cloudy\, 10°C\, 0% chance of rain\nLIGHT:
-  after dark (sunrise 07:47\, sunset 16:13)\nTIDES: Neap tides\, small ran
- ge.\n\nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic prediction (TICON
- -4). Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
+ f height (estimate): knee to waist high\nWind: 11 mph from the SSE\, gust
+ ing 17 mph (cross-offshore at the pick)\nConditions: Clean but short-peri
+ od\, so a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAls
+ o considered: Les Brayes (cross-offshore)\; Petit Port (cross-offshore)\n
+ Sea temperature: 13.3°C\n\nSAIL: 23:28–02:28 on the flood or 02:28–0
+ 5:28 on the ebb\n\nWEATHER at 23:28: overcast\, 11°C\, 3% chance of rain
+ \nLIGHT: after dark (sunrise 07:47\, sunset 16:13)\nTIDES: Neap tides\, s
+ mall range.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic predictio
+ n (TICON-4). Weather\, swell and sea temperature: Open-Meteo. Not for nav
+ igation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 02:28 (8.8 m) · surf 23:28 
@@ -251,22 +137,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261204T085800Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261204T085815Z
 DTEND:20261204T092815Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 08:58 (3.5 m)
 DESCRIPTION:LOW TIDE 08:58\, 3.5 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261204T145600Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261204T145605Z
 DTEND:20261204T152605Z
 LOCATION:St Helier\, Jersey
@@ -275,16 +161,16 @@ SUMMARY:▲ High tide 14:56 (9.1 m) · surf 11:56 · 0.5 m clean · Water
  splash
 DESCRIPTION:HIGH TIDE 14:56\, 9.1 m above chart datum (St Helier)\n\nSURF
  : 11:56–14:56 on the flooding tide\nSwell: 0.5 m at 9 s from the W\nSur
- f height (estimate): knee to waist high\nWind: 6 mph from the SE\, gustin
- g 10 mph (offshore at the pick)\nConditions: Clean but short-period\, so 
- a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso consid
- ered: Les Brayes (cross-offshore)\; Petit Port (offshore)\nSea temperatur
- e: 13.1°C\n\nSAIL: 11:56–14:56 on the flood or 14:56–17:56 on the eb
- b\n\nWEATHER at 11:56: mostly clear\, 10°C\, 0% chance of rain\nLIGHT: d
- aylight (sunrise 07:47\, sunset 16:13)\nTIDES: Mid-cycle between springs 
- and neaps.\n\nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic prediction
-  (TICON-4). Weather\, swell and sea temperature: Open-Meteo. Not for navi
- gation.
+ f height (estimate): knee to waist high\nWind: 11 mph from the SE\, gusti
+ ng 16 mph (cross-offshore at the pick)\nConditions: Clean but short-perio
+ d\, so a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso
+  considered: Les Brayes (cross-offshore)\; Petit Port (offshore)\nSea tem
+ perature: 13.3°C\n\nSAIL: 11:56–14:56 on the flood or 14:56–17:56 on
+  the ebb\n\nWEATHER at 11:56: overcast\, 9°C\, 3% chance of rain\nLIGHT:
+  daylight (sunrise 07:47\, sunset 16:13)\nTIDES: Mid-cycle between spring
+ s and neaps.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic predicti
+ on (TICON-4). Weather\, swell and sea temperature: Open-Meteo. Not for na
+ vigation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 14:56 (9.1 m) · surf 11:56 
@@ -294,148 +180,149 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261204T212700Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261204T212722Z
 DTEND:20261204T215722Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 21:27 (3.2 m)
 DESCRIPTION:LOW TIDE 21:27\, 3.2 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261205T032500Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261205T032500Z
 DTEND:20261205T035500Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 03:25 (9.2 m) · surf 00:25 · 0.6 m glassy · Wate
- rsplash
+SUMMARY:▲ High tide 03:25 (9.2 m) · surf 00:25 · 0.6 m clean · Water
+ splash
 DESCRIPTION:HIGH TIDE 03:25\, 9.2 m above chart datum (St Helier)\n\nSURF
- : 00:25–03:25 on the flooding tide\nSwell: 0.6 m at 10 s from the W\nSu
- rf height (estimate): knee to waist high\nWind: 4 mph from the NE\, gusti
- ng 6 mph (cross-offshore at the pick)\nConditions: Glassy\nBest spot in J
- ersey: Watersplash (St Ouen's Bay)\nAlso considered: Les Brayes (cross-of
- fshore)\; Petit Port (cross-offshore)\nSea temperature: 13.1°C\n\nSAIL: 
- 00:25–03:25 on the flood or 03:25–06:25 on the ebb\n\nWEATHER at 00:2
- 5: clear\, 8°C\, 0% chance of rain\nLIGHT: after dark (sunrise 07:48\, s
- unset 16:13)\nTIDES: Mid-cycle between springs and neaps.\n\nUpdated 1 De
- c\, 11:24. Tides: St Helier harmonic prediction (TICON-4). Weather\, swel
- l and sea temperature: Open-Meteo. Not for navigation.
+ : 00:25–03:25 on the flooding tide\nSwell: 0.6 m at 11 s from the W\nSu
+ rf height (estimate): knee to waist high\nWind: 7 mph from the SE\, gusti
+ ng 10 mph (offshore at the pick)\nConditions: Clean\, with lined-up groun
+ dswell\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso considered
+ : Les Brayes (offshore)\; Petit Port (offshore)\nSea temperature: 13.3°C
+ \n\nSAIL: 00:25–03:25 on the flood or 03:25–06:25 on the ebb\n\nWEATH
+ ER at 00:25: drizzle\, 10°C\, 0% chance of rain\nLIGHT: after dark (sunr
+ ise 07:48\, sunset 16:13)\nTIDES: Mid-cycle between springs and neaps.\n\
+ nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic prediction (TICON-4). W
+ eather\, swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 03:25 (9.2 m) · surf 00:25 
- · 0.6 m glassy · Watersplash
+ · 0.6 m clean · Watersplash
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261205T095600Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261205T095615Z
-DTEND:20261205T102615Z
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261205T095614Z
+DTEND:20261205T102614Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 09:56 (3.2 m)
 DESCRIPTION:LOW TIDE 09:56\, 3.2 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261205T155000Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
-DTSTART:20261205T155012Z
-DTEND:20261205T162012Z
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261205T155013Z
+DTEND:20261205T162013Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 15:50 (9.4 m) · surf 12:50 · 0.9 m clean · Water
- splash
+SUMMARY:▲ High tide 15:50 (9.4 m) · surf 12:50 · 1.0 m glassy · Wate
+ rsplash
 DESCRIPTION:HIGH TIDE 15:50\, 9.4 m above chart datum (St Helier)\n\nSURF
- : 12:50–15:50 on the flooding tide\nSwell: 0.9 m at 11 s from the W\nSu
- rf height (estimate): waist to chest high\nWind: 7 mph from the ENE\, gus
- ting 15 mph (offshore at the pick)\nConditions: Clean\, with lined-up gro
- undswell\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso consider
- ed: Les Brayes (offshore)\; Petit Port (offshore)\nSea temperature: 13.0
- °C\n\nSAIL: 12:50–15:50 on the flood or 15:50–18:50 on the ebb\n\nWE
- ATHER at 12:50: overcast\, 7°C\, 0% chance of rain\nLIGHT: daylight (sun
- rise 07:48\, sunset 16:13)\nTIDES: Mid-cycle between springs and neaps.\n
- \nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic prediction (TICON-4). 
- Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
+ : 12:50–15:50 on the flooding tide\nSwell: 1.0 m at 11 s from the W\nSu
+ rf height (estimate): waist to chest high\nWind: 3 mph from the E\, gusti
+ ng 7 mph (offshore at the pick)\nConditions: Glassy\nBest spot in Jersey:
+  Watersplash (St Ouen's Bay)\nAlso considered: Les Brayes (offshore)\; Pe
+ tit Port (offshore)\nSea temperature: 13.3°C\n\nSAIL: 12:50–15:50 on t
+ he flood or 15:50–18:50 on the ebb\n\nWEATHER at 12:50: clear\, 10°C\,
+  3% chance of rain\nLIGHT: daylight (sunrise 07:48\, sunset 16:13)\nTIDES
+ : Mid-cycle between springs and neaps.\n\nUpdated 2 Dec\, 17:57. Tides: S
+ t Helier harmonic prediction (TICON-4). Weather\, swell and sea temperatu
+ re: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 15:50 (9.4 m) · surf 12:50 
- · 0.9 m clean · Watersplash
+ · 1.0 m glassy · Watersplash
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261205T221900Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261205T221911Z
 DTEND:20261205T224911Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 22:19 (2.9 m)
 DESCRIPTION:LOW TIDE 22:19\, 2.9 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261206T041400Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261206T041338Z
 DTEND:20261206T044338Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 04:13 (9.6 m) · surf 01:13 · 1.0 m glassy · Wate
- rsplash
+SUMMARY:▲ High tide 04:13 (9.6 m) · surf 01:13 · 1.1 m clean · Water
+ splash
 DESCRIPTION:HIGH TIDE 04:13\, 9.6 m above chart datum (St Helier)\n\nSURF
- : 01:13–04:13 on the flooding tide\nSwell: 1.0 m at 11 s from the W\nSu
- rf height (estimate): waist to chest high\nWind: 0 mph from the NNE\, gus
- ting 14 mph (cross-offshore at the pick)\nConditions: Glassy\nBest spot i
- n Jersey: Watersplash (St Ouen's Bay)\nAlso considered: Les Brayes (cross
- -offshore)\; Petit Port (cross-shore)\nSea temperature: 13.0°C\n\nSAIL: 
- 01:13–04:13 on the flood or 04:13–07:13 on the ebb\n\nWEATHER at 01:1
- 3: overcast\, 9°C\, 3% chance of rain\nLIGHT: after dark (sunrise 07:49\
- , sunset 16:12)\nTIDES: Mid-cycle between springs and neaps.\n\nUpdated 1
-  Dec\, 11:24. Tides: St Helier harmonic prediction (TICON-4). Weather\, s
- well and sea temperature: Open-Meteo. Not for navigation.
+ : 01:13–04:13 on the flooding tide\nSwell: 1.1 m at 11 s from the W\nSu
+ rf height (estimate): waist to chest high\nWind: 13 mph from the ENE\, gu
+ sting 20 mph (cross-offshore at the pick)\nConditions: Clean\, with lined
+ -up groundswell\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso c
+ onsidered: Les Brayes (cross-offshore)\; Petit Port (cross-offshore)\nSea
+  temperature: 13.2°C\n\nSAIL: 01:13–04:13 on the flood or 04:13–07:1
+ 3 on the ebb\n\nWEATHER at 01:13: mostly clear\, 8°C\, 5% chance of rain
+ \nLIGHT: after dark (sunrise 07:49\, sunset 16:12)\nTIDES: Mid-cycle betw
+ een springs and neaps.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmoni
+ c prediction (TICON-4). Weather\, swell and sea temperature: Open-Meteo. 
+ Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 04:13 (9.6 m) · surf 01:13 
- · 1.0 m glassy · Watersplash
+ · 1.1 m clean · Watersplash
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261206T104600Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261206T104622Z
 DTEND:20261206T111622Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 10:46 (2.9 m)
 DESCRIPTION:LOW TIDE 10:46\, 2.9 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261206T163800Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261206T163737Z
 DTEND:20261206T170737Z
 LOCATION:St Helier\, Jersey
@@ -444,16 +331,16 @@ SUMMARY:▲ High tide 16:37 (9.7 m) · surf 13:37 · 0.9 m clean · Water
  splash
 DESCRIPTION:HIGH TIDE 16:37\, 9.7 m above chart datum (St Helier)\n\nSURF
  : 13:37–16:37 on the flooding tide\nSwell: 0.9 m at 10 s from the W\nSu
- rf height (estimate): waist to chest high\nWind: 12 mph from the ENE\, gu
- sting 23 mph (cross-offshore at the pick)\nConditions: Clean but short-pe
- riod\, so a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nA
- lso considered: Les Brayes (cross-offshore)\; Petit Port (cross-offshore)
- \nSea temperature: 12.9°C\n\nSAIL: 13:37–16:37 on the flood or 16:37
- –19:37 on the ebb\n\nWEATHER at 13:37: overcast\, 11°C\, 3% chance of 
- rain\nLIGHT: daylight (sunrise 07:49\, sunset 16:12)\nTIDES: Mid-cycle be
- tween springs and neaps.\n\nUpdated 1 Dec\, 11:24. Tides: St Helier harmo
- nic prediction (TICON-4). Weather\, swell and sea temperature: Open-Meteo
- . Not for navigation.
+ rf height (estimate): about waist high\nWind: 11 mph from the ENE\, gusti
+ ng 17 mph (cross-offshore at the pick)\nConditions: Clean\, with lined-up
+  groundswell\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso cons
+ idered: Les Brayes (cross-offshore)\; Petit Port (cross-offshore)\nSea te
+ mperature: 13.2°C\n\nSAIL: 13:37–16:37 on the flood or 16:37–19:37 o
+ n the ebb\n\nWEATHER at 13:37: overcast\, 7°C\, 0% chance of rain\nLIGHT
+ : daylight (sunrise 07:49\, sunset 16:12)\nTIDES: Mid-cycle between sprin
+ gs and neaps.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic predict
+ ion (TICON-4). Weather\, swell and sea temperature: Open-Meteo. Not for n
+ avigation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 16:37 (9.7 m) · surf 13:37 
@@ -463,22 +350,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261206T230500Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261206T230504Z
 DTEND:20261206T233504Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 23:05 (2.8 m)
 DESCRIPTION:LOW TIDE 23:05\, 2.8 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261207T045700Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261207T045715Z
 DTEND:20261207T052715Z
 LOCATION:St Helier\, Jersey
@@ -487,15 +374,16 @@ SUMMARY:▲ High tide 04:57 (9.9 m) · surf 01:57 · 0.7 m clean · Water
  splash
 DESCRIPTION:HIGH TIDE 04:57\, 9.9 m above chart datum (St Helier)\n\nSURF
  : 01:57–04:57 on the flooding tide\nSwell: 0.7 m at 9 s from the W\nSur
- f height (estimate): about waist high\nWind: 10 mph from the E\, gusting 
- 27 mph (offshore at the pick)\nConditions: Clean but short-period\, so a 
- bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso consider
- ed: Les Brayes (offshore)\; Petit Port (offshore)\nSea temperature: 12.8
- °C\n\nSAIL: 01:57–04:57 on the flood or 04:57–07:57 on the ebb\n\nWE
- ATHER at 01:57: clear\, 8°C\, 0% chance of rain\nLIGHT: after dark (sunr
- ise 07:50\, sunset 16:12)\nTIDES: Mid-cycle between springs and neaps.\n\
- nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic prediction (TICON-4). W
- eather\, swell and sea temperature: Open-Meteo. Not for navigation.
+ f height (estimate): knee to waist high\nWind: 7 mph from the SE\, gustin
+ g 18 mph (offshore at the pick)\nConditions: Clean but short-period\, so 
+ a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso consid
+ ered: Les Brayes (offshore)\; Petit Port (offshore)\nSea temperature: 13.
+ 2°C\n\nSAIL: 01:57–04:57 on the flood or 04:57–07:57 on the ebb\n\nW
+ EATHER at 01:57: mostly clear\, 5°C\, 0% chance of rain\nLIGHT: after da
+ rk (sunrise 07:50\, sunset 16:12)\nTIDES: Mid-cycle between springs and n
+ eaps.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic prediction (TIC
+ ON-4). Weather\, swell and sea temperature: Open-Meteo. Not for navigatio
+ n.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 04:57 (9.9 m) · surf 01:57 
@@ -505,87 +393,185 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261207T113200Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261207T113159Z
 DTEND:20261207T120159Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 11:31 (2.7 m)
 DESCRIPTION:LOW TIDE 11:31\, 2.7 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261207T172100Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261207T172036Z
 DTEND:20261207T175036Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 17:20 (9.9 m) · surf 14:20 · 0.5 m clean · Water
+SUMMARY:▲ High tide 17:20 (9.9 m) · surf 14:20 · 0.4 m clean · Water
  splash
 DESCRIPTION:HIGH TIDE 17:20\, 9.9 m above chart datum (St Helier)\n\nSURF
- : 14:20–17:20 on the flooding tide\nSwell: 0.5 m at 9 s from the W\nSur
- f height (estimate): ankle to knee high\nWind: 9 mph from the SE\, gustin
- g 21 mph (offshore at the pick)\nConditions: Clean but short-period\, so 
+ : 14:20–17:20 on the flooding tide\nSwell: 0.4 m at 9 s from the W\nSur
+ f height (estimate): ankle to knee high\nWind: 4 mph from the SE\, gustin
+ g 13 mph (offshore at the pick)\nConditions: Clean but short-period\, so 
  a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso consid
- ered: Les Brayes (offshore)\; Petit Port (offshore)\nSea temperature: 12.
- 8°C\n\nSAIL: 14:20–17:20 on the flood or 17:20–20:20 on the ebb\n\nW
- EATHER at 14:20: overcast\, 7°C\, 4% chance of rain\nLIGHT: daylight (su
- nrise 07:50\, sunset 16:12)\nTIDES: Mid-cycle between springs and neaps.\
- n\nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic prediction (TICON-4).
-  Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
+ ered: Les Brayes (cross-offshore)\; Petit Port (offshore)\nSea temperatur
+ e: 13.1°C\n\nSAIL: 14:20–17:20 on the flood or 17:20–20:20 on the eb
+ b\n\nWEATHER at 14:20: clear\, 7°C\, 1% chance of rain\nLIGHT: daylight 
+ (sunrise 07:50\, sunset 16:12)\nTIDES: Mid-cycle between springs and neap
+ s.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic prediction (TICON-
+ 4). Weather\, swell and sea temperature: Open-Meteo. Not for navigation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 17:20 (9.9 m) · surf 14:20 
- · 0.5 m clean · Watersplash
+ · 0.4 m clean · Watersplash
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261207T234800Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261207T234753Z
 DTEND:20261208T001753Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
 SUMMARY:▼ Low tide 23:47 (2.7 m)
 DESCRIPTION:LOW TIDE 23:47\, 2.7 m above chart datum (St Helier)\n\nUpdat
- ed 1 Dec\, 11:24.
+ ed 2 Dec\, 17:57.
 END:VEVENT
 BEGIN:VEVENT
 UID:tideline-sthelier-20261208T053800Z@tideline
-DTSTAMP:20261201T112405Z
-LAST-MODIFIED:20261201T112405Z
-SEQUENCE:498923
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
 DTSTART:20261208T053735Z
 DTEND:20261208T060735Z
 LOCATION:St Helier\, Jersey
 TRANSP:TRANSPARENT
-SUMMARY:▲ High tide 05:37 (10.1 m) · surf 02:37 · 0.8 m clean · Wate
+SUMMARY:▲ High tide 05:37 (10.1 m) · surf 02:37 · 0.4 m bumpy · Wate
  rsplash
 DESCRIPTION:HIGH TIDE 05:37\, 10.1 m above chart datum (St Helier)\n\nSUR
- F: 02:37–05:37 on the flooding tide\nSwell: 0.8 m at 8 s from the W\nSu
- rf height (estimate): about waist high\nWind: 13 mph from the S\, gusting
-  24 mph (cross-offshore at the pick)\nConditions: Clean but short-period\
- , so a bit weak\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso c
- onsidered: Les Brayes (cross-shore)\; Petit Port (cross-offshore)\nSea te
- mperature: 12.7°C\n\nSAIL: 02:37–05:37 on the flood or 05:37–08:37 o
- n the ebb\n\nWEATHER at 02:37: overcast\, 6°C\, 9% chance of rain\nLIGHT
- : after dark (sunrise 07:51\, sunset 16:12)\nTIDES: Mid-cycle between spr
- ings and neaps.\n\nUpdated 1 Dec\, 11:24. Tides: St Helier harmonic predi
- ction (TICON-4). Weather\, swell and sea temperature: Open-Meteo. Not for
-  navigation.
+ F: 02:37–05:37 on the flooding tide\nSwell: 0.4 m at 9 s from the W\nSu
+ rf height (estimate): ankle to knee high\nWind: 6 mph from the WSW\, gust
+ ing 15 mph (cross-onshore at the pick)\nConditions: Fairly clean\, light 
+ texture\nBest spot in Jersey: Watersplash (St Ouen's Bay)\nAlso considere
+ d: Les Brayes (cross-onshore)\; Petit Port (cross-onshore)\nSea temperatu
+ re: 13.0°C\n\nSAIL: 02:37–05:37 on the flood or 05:37–08:37 on the e
+ bb\n\nWEATHER at 02:37: overcast\, 8°C\, 11% chance of rain\nLIGHT: afte
+ r dark (sunrise 07:51\, sunset 16:12)\nTIDES: Mid-cycle between springs a
+ nd neaps.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic prediction 
+ (TICON-4). Weather\, swell and sea temperature: Open-Meteo. Not for navig
+ ation.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Surf window opens now. High tide 05:37 (10.1 m) · surf 02:37
-  · 0.8 m clean · Watersplash
+  · 0.4 m bumpy · Watersplash
 TRIGGER:-PT3H
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261208T121500Z@tideline
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261208T121504Z
+DTEND:20261208T124504Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▼ Low tide 12:15 (2.5 m)
+DESCRIPTION:LOW TIDE 12:15\, 2.5 m above chart datum (St Helier)\n\nUpdat
+ ed 2 Dec\, 17:57.
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261208T180000Z@tideline
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261208T180027Z
+DTEND:20261208T183027Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▲ High tide 18:00 (9.9 m) · surf 15:00 · 0.5 m choppy · Wate
+ rsplash
+DESCRIPTION:HIGH TIDE 18:00\, 9.9 m above chart datum (St Helier)\n\nSURF
+ : 15:00–18:00 on the flooding tide\nSwell: 0.5 m at 8 s from the W\nSur
+ f height (estimate): ankle to knee high\nWind: 12 mph from the SW\, gusti
+ ng 20 mph (cross-onshore at the pick)\nConditions: Choppy and blown out\n
+ Best spot in Jersey: Watersplash (St Ouen's Bay)\nAlso considered: Les Br
+ ayes (cross-onshore)\; Petit Port (cross-onshore)\nSea temperature: 13.0
+ °C\n\nSAIL: 15:00–18:00 on the flood or 18:00–21:00 on the ebb\n\nWE
+ ATHER at 15:00: partly cloudy\, 10°C\, 9% chance of rain\nLIGHT: dayligh
+ t (sunrise 07:51\, sunset 16:12)\nTIDES: Mid-cycle between springs and ne
+ aps.\n\nUpdated 2 Dec\, 17:57. Tides: St Helier harmonic prediction (TICO
+ N-4). Weather\, swell and sea temperature: Open-Meteo. Not for navigation
+ .
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Surf window opens now. High tide 18:00 (9.9 m) · surf 15:00 
+ · 0.5 m choppy · Watersplash
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261209T002900Z@tideline
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261209T002902Z
+DTEND:20261209T005902Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▼ Low tide 00:29 (2.6 m)
+DESCRIPTION:LOW TIDE 00:29\, 2.6 m above chart datum (St Helier)\n\nUpdat
+ ed 2 Dec\, 17:57.
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261209T061500Z@tideline
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261209T061525Z
+DTEND:20261209T064525Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▲ High tide 06:15 (10.2 m) · surf 03:15 · 0.8 m choppy · Wat
+ ersplash
+DESCRIPTION:HIGH TIDE 06:15\, 10.2 m above chart datum (St Helier)\n\nSUR
+ F: 03:15–06:15 on the flooding tide\nSwell: 0.8 m at 10 s from the W\nS
+ urf height (estimate): about waist high\nWind: 18 mph from the W\, gustin
+ g 32 mph (onshore at the pick)\nConditions: Choppy and blown out\nBest sp
+ ot in Jersey: Watersplash (St Ouen's Bay)\nAlso considered: Les Brayes (o
+ nshore)\; St Brelade's Bay (cross-shore)\nSea temperature: 12.9°C\n\nSAI
+ L: 03:15–06:15 on the flood or 06:15–09:15 on the ebb\n\nWEATHER at 0
+ 3:15: drizzle\, 12°C\, 4% chance of rain\nLIGHT: after dark (sunrise 07:
+ 52\, sunset 16:12)\nTIDES: Mid-cycle between springs and neaps.\n\nUpdate
+ d 2 Dec\, 17:57. Tides: St Helier harmonic prediction (TICON-4). Weather\
+ , swell and sea temperature: Open-Meteo. Not for navigation.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Surf window opens now. High tide 06:15 (10.2 m) · surf 03:15
+  · 0.8 m choppy · Watersplash
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tideline-sthelier-20261209T125600Z@tideline
+DTSTAMP:20261202T175717Z
+LAST-MODIFIED:20261202T175717Z
+SEQUENCE:498953
+DTSTART:20261209T125605Z
+DTEND:20261209T132605Z
+LOCATION:St Helier\, Jersey
+TRANSP:TRANSPARENT
+SUMMARY:▼ Low tide 12:56 (2.5 m)
+DESCRIPTION:LOW TIDE 12:56\, 2.5 m above chart datum (St Helier)\n\nUpdat
+ ed 2 Dec\, 17:57.
 END:VEVENT
 END:VCALENDAR
